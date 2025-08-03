@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+ENV/
+*.env
+
+# VS Code
+.vscode/
+
+# macOS / Linux
+.DS_Store
+
+# Sistema
+*.log
+
+# Uploads e arquivos temporários
+*.bak
+*.swp
+tmp/
